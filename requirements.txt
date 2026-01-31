@@ -1,0 +1,6 @@
+pyrogram
+python-dotenv
+pyzipper
+aiohttp
+img2pdf
+pillow

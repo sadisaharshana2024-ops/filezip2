@@ -1,0 +1,41 @@
+HOW TO RUN THIS BOT ON ANDROID (Pydroid 3)
+==============================================
+
+Yes! You can run this bot on your phone using the "Pydroid 3" app.
+
+STEP 1: PREPARE FILES
+---------------------
+1. Copy this entire folder to your phone's storage.
+   (e.g., Internal Storage > TelegramBot)
+
+STEP 2: SETUP PYDROID 3
+-----------------------
+1. Install "Pydroid 3" from the Google Play Store.
+2. Open the app.
+3. Tap the generic "Menu" icon (3 lines) -> "Pip".
+4. Tap "Quick Install" and look for "Pyrogram" (install it).
+5. For the other libraries, go to the "Install" tab and type the names manually, one by one, then tap "CHECK" or "INSTALL":
+   - pyzipper
+   - aiohttp
+   - img2pdf
+   - pillow
+   - python-dotenv
+
+   (Note: If any fail, check the "Use prebuilt libraries" repository plugin for Pydroid, usually prompted by the app).
+
+STEP 3: CONFIGURE ENV
+---------------------
+1. Make sure your `.env` file is in the folder on your phone.
+2. Pydroid 3 can read this file just fine.
+
+STEP 4: RUNNING THE BOT
+-----------------------
+1. In Pydroid 3, tap the Folder icon -> Open.
+2. Navigate to your bot folder and select `bot.py`.
+3. Tap the big Yellow "Play" button.
+
+IMPORTANT TIPS
+--------------
+- WAKELOCK: Android will kill the bot if you turn off your screen. 
+  Swipe left to open the menu, go to Settings > System, and enable "Wakelock" or "Keep screen on" while the code is running.
+- BATTERY SAVER: Exclude Pydroid 3 from your phone's battery optimization settings to prevent it from being stopped in the background.

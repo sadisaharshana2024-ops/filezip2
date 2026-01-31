@@ -1,0 +1,50 @@
+HOW TO HOST ON HEROKU
+=====================
+
+I have already created the necessary files for you:
+- `Procfile` (Tells Heroku how to run the bot)
+- `runtime.txt` (Tells Heroku to use Python 3.11)
+- `requirements.txt` (Your dependencies)
+
+METHOD 1: USING GITHUB (Recommended - Easiest)
+----------------------------------------------
+1. Upload this entire folder to a new GitHub Repository.
+   - Make sure `Procfile`, `runtime.txt` and `requirements.txt` are included.
+2. Go to Heroku Dashboard -> New -> Create New App.
+3. Give it a name and click "Create App".
+4. Go to the "Deploy" tab.
+5. Under "Deployment method", select "GitHub".
+6. Connect your GitHub account and search for your repository.
+7. Click "Connect".
+8. Scroll down and click "Deploy Branch".
+
+METHOD 2: USING HEROKU CLI
+--------------------------
+1. Install Heroku CLI (https://devcenter.heroku.com/articles/heroku-cli).
+2. Open terminal in this folder.
+3. Login: `heroku login`
+4. Create app: `heroku create your-app-name`
+5. Push code:
+   `git init`
+   `git add .`
+   `git commit -m "Deploying bot"`
+   `git push heroku master`
+
+IMPORTANT: CONFIG VARIABLES
+---------------------------
+After deploying, your bot will crash because it doesn't know your API keys yet!
+
+1. Go to your Heroku App Dashboard.
+2. Click "Settings".
+3. Click "Reveal Config Vars".
+4. Add these 3 variables (copy them from your `.env` file):
+   - Key: `API_ID`      Value: (your numbers)
+   - Key: `API_HASH`    Value: (your hash)
+   - Key: `BOT_TOKEN`   Value: (your token)
+
+5. Once added, go to the "Resources" tab.
+6. Click the little pencil icon next to `worker`.
+7. Flip the switch ON (so it turns blue/green).
+8. Click "Confirm".
+
+Your bot is now live 24/7!
